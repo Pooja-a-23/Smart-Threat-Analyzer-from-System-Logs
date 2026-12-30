@@ -1,4 +1,3 @@
-
 import re
 import pandas as pd
 import streamlit as st
@@ -11,8 +10,7 @@ import numpy as np
 import os
 
 # ---------------- CONFIG ----------------
-LOG_FILE = r"D:\MyProjects\Major_Proj\threat_analyzer\system_logs_100"
-
+LOG_FILE = "system_logs_100"
 # Rule-based patterns
 PATTERNS = {
     "Failed login": r"failed password|authentication failure|invalid user",
@@ -21,14 +19,6 @@ PATTERNS = {
     "Web 404 error": r" 404 ",
 }
 
-# Email settings
-SMTP_SERVER = "smtp.gmail.com"
-SMTP_PORT = 587
-EMAIL_FROM = "projectproject1705@gmail.com"
-
-# ⚠ Use environment variable for password for security
-EMAIL_PASSWORD = os.getenv("EMAIL_PASSWORD", "flhc nhua xnrr xjuc")
-EMAIL_TO = "projectproject1705@gmail.com"
 
 # ---------------- LOG ANALYSIS ----------------
 def analyze_logs():
@@ -108,35 +98,23 @@ if has_ml_alerts:
 else:
     st.success("No anomalies detected by ML.")
 
-# ---------------- AUTOMATIC SINGLE EMAIL ALERT ----------------
-if has_rule_alerts or has_ml_alerts:
-    # Combine results into one email
-    body = ""
-    if has_rule_alerts:
-        body += "Rule-Based Suspicious Activity:\n"
-        body += df_rules.to_string(index=False)
-        body += "\n\n"
-    if has_ml_alerts:
-        body += "ML-Based Anomalies:\n"
-        body += df_ml_anomalies.to_string(index=False)
+# ---------------- AUTOMATIC EMAIL ALERT ----------------
 
-    msg = MIMEMultipart()
-    msg["From"] = EMAIL_FROM
-    msg["To"] = EMAIL_TO
-    msg["Subject"] = "⚠️ Hybrid Log Analyzer: Suspicious Activity Detected"
-    msg.attach(MIMEText(body, "plain"))
+# TODO: Implement automated email notifications.
+# Future integration:
+# 1. Configure SMTP server.
+# 2. Configure sender and receiver email addresses.
+# 3. Use environment variables for secure authentication.
+# 4. Combine rule-based and ML-based detection results.
+# 5. Send consolidated email alerts when suspicious activity is detected.
 
-    try:
-        with smtplib.SMTP(SMTP_SERVER, SMTP_PORT) as server:
-            server.starttls()
-            server.login(EMAIL_FROM, EMAIL_PASSWORD)
-            server.sendmail(EMAIL_FROM, EMAIL_TO, msg.as_string())
-        st.success(f"📧 Consolidated alert email sent to {EMAIL_TO}")
-    except Exception as e:
-        st.error(f"❌ Failed to send email: {e}")
+# Email notification functionality will be added in a future update.
+
+
+#----------------------TO RUN-----------------------------
 # .\.venv\Scripts\activate
 # pip install streamlit
-# python -m streamlit run hysys.py
+# python -m streamlit run hybrid_system_run.py
 
 
 
