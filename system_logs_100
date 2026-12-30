@@ -1,0 +1,89 @@
+Sep 09 09:01:12 server1 sshd[1024]: Failed password for invalid user admin from 192.168.1.100 port 54421 ssh2
+Sep 09 09:05:43 server1 sshd[1050]: Accepted password for user1 from 192.168.1.105 port 55201 ssh2
+Sep 09 09:08:30 server1 sudo: user1 : TTY=pts/0 ; PWD=/home/user1 ; USER=root ; COMMAND=/bin/cat /etc/shadow
+Sep 09 09:12:19 server1 httpd[2045]: 404 GET /favicon.ico from 192.168.1.150
+Sep 09 09:20:42 WIN-1234 Security: Event ID 4625 - An account failed to log on
+Sep 09 09:30:15 server1 sshd[1088]: Failed password for invalid user root from 192.168.1.200 port 60121 ssh2
+Sep 09 09:40:11 server1 cron[1205]: (root) CMD (/usr/bin/backup)
+Sep 09 09:45:25 server1 sshd[1101]: Connection closed by 192.168.1.105 port 55201
+Sep 09 09:50:36 server1 httpd[2050]: 404 GET /robots.txt from 192.168.1.150
+Sep 10 08:01:12 server1 sshd[1024]: Failed password for invalid user guest from 192.168.1.111 port 52144 ssh2
+Sep 10 08:03:55 server1 sshd[1033]: Accepted password for devuser from 192.168.1.102 port 51422 ssh2
+Sep 10 08:05:12 server1 sudo: devuser : TTY=pts/1 ; PWD=/var/www ; USER=root ; COMMAND=/bin/kill -9 1223
+Sep 10 08:09:43 server1 httpd[2001]: 404 GET /unknown.png from 192.168.1.150
+Sep 10 08:11:29 WIN-SYS02 Security: Event ID 4625 - Account logon failed for user bob
+Sep 10 08:14:30 server1 sshd[1044]: Failed password for invalid user admin from 192.168.1.99 port 60011 ssh2
+Sep 10 08:16:01 server1 cron[1180]: (root) CMD (/usr/local/bin/cleanup)
+Sep 10 08:21:55 server1 sshd[1066]: Connection closed by 192.168.1.102 port 51422
+Sep 10 08:23:14 server1 httpd[2005]: 404 GET /wp-login.php from 192.168.1.150
+Sep 10 08:25:02 server1 sshd[1077]: Failed password for invalid user test from 192.168.1.201 port 60221 ssh2
+Sep 10 08:29:48 server1 sshd[1090]: Accepted password for user2 from 192.168.1.118 port 56003 ssh2
+Sep 10 08:32:16 server1 sudo: user2 : TTY=pts/2 ; PWD=/home/user2 ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Sep 10 08:35:40 server1 kernel: CPU temperature normal: 57°C
+Sep 10 08:38:22 server1 kernel: High memory usage detected: 92%
+Sep 10 08:41:55 WIN-SYS09 Security: Event ID 4624 - Successful logon user=alex
+Sep 10 08:45:13 server1 audit[1402]: Unauthorized file access attempt on /etc/ssh/sshd_config
+Sep 10 08:49:40 server1 sshd[1122]: Failed password for invalid user backup from 192.168.1.230 port 53444 ssh2
+Sep 10 08:52:09 server1 sshd[1125]: PAM authentication failure for user3
+Sep 10 08:54:33 server1 systemd[1]: Started nginx service
+Sep 10 08:57:21 server1 httpd[2010]: GET /index.html 200 OK from 192.168.1.55
+Sep 10 09:00:44 server1 httpd[2012]: 404 GET /robots.txt from 192.168.1.150
+Sep 10 09:03:18 server1 sshd[1150]: Failed password for invalid user oracle from 192.168.1.170 port 42122 ssh2
+Sep 10 09:05:44 server1 kernel: Disk failure warning on /dev/sda
+Sep 10 09:09:12 server1 sudo: user3 : user NOT in sudoers ; TTY=pts/3 ; PWD=/home/user3
+Sep 10 09:13:55 server1 sshd[1199]: session opened for user admin
+Sep 10 09:18:14 server1 sshd[1202]: Multiple failed attempts detected from 192.168.1.250
+Sep 10 09:20:40 WIN-HOST44 System: Event ID 7034 - Service terminated unexpectedly
+Sep 10 09:23:56 server1 httpd[2020]: 500 Internal Server Error on /api/v1/data
+Sep 10 09:26:44 server1 sshd[1211]: Failed password for invalid user root from 192.168.1.150 port 63312 ssh2
+Sep 10 09:29:30 server1 systemd[1]: Unexpected restart of database.service
+Sep 10 09:31:45 server1 kernel: Suspicious process detected: pid 3490 name=unknown
+Sep 10 09:34:18 server1 sshd[1225]: Connection closed by 192.168.1.230 port 53444
+Sep 10 09:37:55 server1 httpd[2024]: 404 GET /admin.php from 192.168.1.150
+Sep 10 09:40:11 server1 kernel: Unauthorized permission change on /etc/passwd
+Sep 10 09:43:22 server1 sudo: user4 : TTY=pts/4 ; PWD=/opt ; USER=root ; COMMAND=/bin/rm -rf /var/log/*
+Sep 10 09:46:10 WIN-LOG01 Security: Event ID 4625 - Failed login for user michael
+Sep 10 09:49:55 server1 sshd[1260]: Failed password for invalid user ftp from 192.168.1.175 port 53321 ssh2
+Sep 10 09:53:18 server1 kernel: Network traffic spike detected: 300MB/s
+Sep 10 09:55:40 server1 sshd[1280]: Accepted password for user5 from 192.168.1.105 port 55201 ssh2
+Sep 10 09:58:27 server1 audit[1521]: New admin account created: username=tempadmin
+Sep 10 10:00:00 server1 cron[1300]: (root) CMD (/usr/bin/backup)
+Sep 10 10:02:45 server1 sshd[1305]: Failed password for invalid user admin from 192.168.1.99 port 60142 ssh2
+Sep 10 10:04:58 server1 httpd[2031]: 404 GET /favicon.ico from 192.168.1.150
+Sep 10 10:06:22 server1 kernel: Unexpected reboot detected
+Sep 10 10:08:39 WIN-SRV10 Security: Event ID 4625 - Logon failure for user sarah
+Sep 10 10:11:55 server1 sshd[1314]: User login succeeded for user6
+Sep 10 10:14:22 server1 sudo: user6 : TTY=pts/1 ; PWD=/tmp ; USER=root ; COMMAND=/usr/bin/useradd hacker
+Sep 10 10:16:48 server1 httpd[2032]: 404 GET /secret from 192.168.1.150
+Sep 10 10:19:32 server1 sshd[1321]: Failed password for invalid user testuser from 192.168.1.200 port 54122 ssh2
+Sep 10 10:23:02 server1 systemd[1]: Service sshd restarted unexpectedly
+Sep 10 10:26:40 server1 kernel: High I/O wait detected on CPU core 3
+Sep 10 10:29:11 server1 sshd[1330]: Connection closed by 192.168.1.200 port 54122
+Sep 10 10:31:58 server1 httpd[2035]: 404 GET /admin/login from 192.168.1.150
+Sep 10 10:34:30 server1 audit[1603]: Unauthorized sudo attempt by user7
+Sep 10 10:37:14 server1 sshd[1350]: Failed password for invalid user dbadmin from 192.168.1.250 port 63112 ssh2
+Sep 10 10:39:48 WIN-SYS50 Security: Event ID 4625 - Failed login for user root
+Sep 10 10:42:21 server1 sshd[1370]: session opened for user user7
+Sep 10 10:45:10 server1 sudo: user7 : TTY=pts/2 ; PWD=/home/user7 ; USER=root ; COMMAND=/bin/mkdir /root/tmp
+Sep 10 10:47:55 server1 kernel: Abnormal number of open connections detected
+Sep 10 10:51:33 server1 httpd[2040]: 404 GET /config.php from 192.168.1.150
+Sep 10 10:54:12 server1 sshd[1381]: Failed password for invalid user root from 192.168.1.99 port 60001 ssh2
+Sep 10 10:57:34 server1 systemd[1]: CPU load average exceeded threshold: 98%
+Sep 10 11:00:45 WIN-SYS11 Security: Event ID 4625 - Invalid login attempt for user admin
+Sep 10 11:03:18 server1 sshd[1393]: Multiple failed authentication attempts detected
+Sep 10 11:06:40 server1 httpd[2055]: 404 GET /server-status from 192.168.1.150
+Sep 10 11:09:55 server1 kernel: Unauthorized SSH key added to /root/.ssh
+Sep 10 11:13:21 server1 audit[1720]: Suspicious binary executed: /tmp/xmr-miner
+Sep 10 11:16:59 server1 sshd[1404]: Accepted password for user9 from 192.168.1.105 port 55201 ssh2
+Sep 10 11:20:33 server1 sudo: user9 : user NOT in sudoers ; TTY=pts/7 ; PWD=/home/user9
+Sep 10 11:23:18 server1 httpd[2060]: 404 GET /public/info from 192.168.1.150
+Sep 10 11:26:52 server1 sshd[1420]: Failed password for invalid user service from 192.168.1.199 port 65012 ssh2
+Sep 10 11:29:40 server1 kernel: File integrity check failed for /usr/bin/ssh
+Sep 10 11:32:11 server1 systemd[1]: Service cron restarted unexpectedly
+Sep 10 11:35:45 server1 sshd[1433]: Connection closed by 192.168.1.199 port 65012
+Sep 10 11:38:30 WIN-SRV02 Security: Event ID 4624 - Login success user=james
+Sep 10 11:41:50 server1 sudo: user10 : TTY=pts/3 ; PWD=/opt ; USER=root ; COMMAND=/usr/bin/chmod 777 /etc/shadow
+Sep 10 11:45:12 server1 httpd[2071]: 404 GET /cgi-bin/test from 192.168.1.150
+Sep 10 11:48:22 server1 kernel: System clock jump detected
+Sep 10 11:51:40 server1 sshd[1450]: Failed password for invalid user postgres from 192.168.1.230 port 53321 ssh2
+Sep 10 11:55:11 server1 audit[1822]: Unusual outbound connection to 45.76.23.12 detected
