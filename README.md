@@ -45,7 +45,7 @@ Smart-Threat-Analyzer/
 │
 ├── analyzer.py
 ├── dashboard.py
-├── hybrid_sys.py
+├── hybrid_system_run.py
 │
 ├── system.log
 ├── system_logs_100
@@ -70,7 +70,7 @@ Smart-Threat-Analyzer/
 - Generates a bar chart showing the number of detections under each rule.
 - Provides a visual interface for monitoring suspicious activities.
 
-**3. `hybrid_sys.py` – Hybrid Threat Analyzer**
+**3. `hybrid_system_run.py` – Hybrid Threat Analyzer**
 
 - Combines rule-based detection with machine-learning-based anomaly detection.
 - Extracts numerical features from individual log entries.
@@ -220,7 +220,7 @@ The Streamlit dashboard displays rule-based detection results in a table and bar
 ### Version 3: Hybrid Threat Analyzer
 
 ```bash
-python -m streamlit run hybrid_sys.py
+python -m streamlit run hybrid_system_run.py
 ```
 
 The hybrid dashboard displays:
