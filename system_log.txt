@@ -1,0 +1,37 @@
+Sep 09 09:01:12 server1 sshd[1024]: Failed password for invalid user admin from 192.168.1.100 port 54421 ssh2
+Sep 09 09:05:43 server1 sshd[1050]: Accepted password for user1 from 192.168.1.105 port 55201 ssh2
+Sep 09 09:08:30 server1 sudo: user1 : TTY=pts/0 ; PWD=/home/user1 ; USER=root ; COMMAND=/bin/cat /etc/shadow
+Sep 09 09:12:19 server1 httpd[2045]: 404 GET /favicon.ico from 192.168.1.150
+Sep 09 09:20:42 WIN-1234 Security: Event ID 4625 - An account failed to log on
+Sep 09 09:30:15 server1 sshd[1088]: Failed password for invalid user root from 192.168.1.200 port 60121 ssh2
+Sep 09 09:40:11 server1 cron[1205]: (root) CMD (/usr/bin/backup)
+Sep 09 09:45:25 server1 sshd[1101]: Connection closed by 192.168.1.105 port 55201
+Sep 09 09:50:36 server1 httpd[2050]: 404 GET /robots.txt from 192.168.1.150
+
+
+ 
+User login succeeded
+User login succeeded
+File accessed by user john
+Service started successfully
+Failed password for invalid user admin           # Known anomaly: Failed login
+sudo: user not in sudoers                         # Known anomaly: Sudo misuse
+GET /index.html 404                               # Known anomaly: Web 404 error
+User login succeeded
+Failed password for invalid user root             # Known anomaly: Failed login
+4625: Windows failed logon detected for user mike # Known anomaly: Windows failed logon
+Service started successfully
+Failed password for invalid user testuser         # Known anomaly: Failed login
+sudo: command not found                            # Known anomaly: Sudo misuse
+GET /favicon.ico 404                              # Known anomaly: Web 404 error
+User logout succeededs
+User logged in from suspicious IP 192.168.10.99
+Unexpected restart of critical service 'X'
+Multiple failed connection attempts detected
+High CPU usage detected on server node 3
+Repeated password change requests from user alice
+Unexpected file permission change on /etc/passwd
+Process crashed without logs: process id 3421
+User session timeout exceeded by 15 minutes
+Unusual network traffic spike detected at 03:00 AM
+New admin account created without approvals
